@@ -29,8 +29,7 @@ curl -fsSL https://raw.githubusercontent.com/intjiraya/dotnet-clean-architecture
 ### Windows (PowerShell)
 
 ```powershell
-Invoke-RestMethod https://raw.githubusercontent.com/intjiraya/dotnet-clean-architecture/main/create-clean-architecture.ps1 `
-| Invoke-Expression; Create-CleanArchitecture MyAwesomeApp
+& ([scriptblock]::Create((Invoke-RestMethod https://raw.githubusercontent.com/intjiraya/dotnet-clean-architecture/main/create-clean-architecture.ps1))) MyAwesomeApp
 ```
 
 Or download and run locally:
