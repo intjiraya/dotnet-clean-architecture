@@ -12,17 +12,42 @@ Built for developers who want:
 
 ## 🚀 Quick Start
 
+### Linux / macOS
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/intjiraya/dotnet-clean-architecture/main/create-clean-architecture.sh \
 | bash -s MyAwesomeApp
-````
+```
 
-### Specify .NET version
+**Specify .NET version:**
 
 ```bash
 ./create-clean-architecture.sh MyApp --net 9
 ./create-clean-architecture.sh MyApp --net net8.0
 ```
+
+### Windows (PowerShell)
+
+```powershell
+Invoke-RestMethod https://raw.githubusercontent.com/intjiraya/dotnet-clean-architecture/main/create-clean-architecture.ps1 `
+| Invoke-Expression; Create-CleanArchitecture MyAwesomeApp
+```
+
+Or download and run locally:
+
+```powershell
+.\create-clean-architecture.ps1 MyAwesomeApp
+```
+
+**Specify .NET version:**
+
+```powershell
+.\create-clean-architecture.ps1 MyApp -Net 9
+.\create-clean-architecture.ps1 MyApp -Net net8.0
+```
+
+> If you get an execution policy error, run:
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
 
 (Default: **.NET 10**)
 
